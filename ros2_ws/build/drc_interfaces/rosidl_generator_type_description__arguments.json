@@ -1,0 +1,13 @@
+{
+  "package_name": "drc_interfaces",
+  "output_dir": "/home/fujiko/DRC2027/ros2_ws/build/drc_interfaces/rosidl_generator_type_description/drc_interfaces",
+  "idl_tuples": [
+    "/home/fujiko/DRC2027/ros2_ws/build/drc_interfaces/rosidl_adapter/drc_interfaces:msg/DriveCommand.idl",
+    "/home/fujiko/DRC2027/ros2_ws/build/drc_interfaces/rosidl_adapter/drc_interfaces:msg/MotorFeedback.idl",
+    "/home/fujiko/DRC2027/ros2_ws/build/drc_interfaces/rosidl_adapter/drc_interfaces:msg/RobotStatus.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

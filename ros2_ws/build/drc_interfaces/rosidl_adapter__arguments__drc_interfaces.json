@@ -1,0 +1,8 @@
+{
+  "package_name": "drc_interfaces",
+  "non_idl_tuples": [
+    "/home/fujiko/DRC2027/ros2_ws/src/drc_interfaces:msg/DriveCommand.msg",
+    "/home/fujiko/DRC2027/ros2_ws/src/drc_interfaces:msg/MotorFeedback.msg",
+    "/home/fujiko/DRC2027/ros2_ws/src/drc_interfaces:msg/RobotStatus.msg"
+  ]
+}

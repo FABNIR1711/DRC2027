@@ -1,0 +1,29 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from drc_interfaces/msg/RobotStatus.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module drc_interfaces {
+  module msg {
+    struct RobotStatus {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "制御モード")
+      uint8 mode;
+
+      @verbatim (language="comment", text=
+        "異常状態")
+      uint32 error_flags;
+
+      @verbatim (language="comment", text=
+        "通信が正常か")
+      boolean communication_ok;
+
+      @verbatim (language="comment", text=
+        "非常停止状態")
+      boolean emergency_stop;
+    };
+  };
+};

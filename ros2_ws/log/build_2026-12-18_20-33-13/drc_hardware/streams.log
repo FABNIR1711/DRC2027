@@ -1,0 +1,44 @@
+[0.005s] Invoking command in '/home/fujiko/DRC2027/ros2_ws/build/drc_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/fujiko/DRC2027/ros2_ws/build/drc_hardware -- -j32 -l32
+[0.017s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.115s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.127s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.130s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.134s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.140s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.167s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.167s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.202s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.282s] -- Configuring done (0.3s)
+[0.286s] -- Generating done (0.0s)
+[0.287s] -- Build files have been written to: /home/fujiko/DRC2027/ros2_ws/build/drc_hardware
+[0.306s] [ 25%] [32mBuilding CXX object CMakeFiles/serial_port.dir/src/serial_port.cpp.o[0m
+[0.410s] [ 50%] [32m[1mLinking CXX static library libserial_port.a[0m
+[0.425s] [ 50%] Built target serial_port
+[0.434s] [ 75%] [32mBuilding CXX object CMakeFiles/serial_test_node.dir/src/serial_test_node.cpp.o[0m
+[1.907s] [100%] [32m[1mLinking CXX executable serial_test_node[0m
+[1.968s] [100%] Built target serial_test_node
+[1.973s] Invoked command in '/home/fujiko/DRC2027/ros2_ws/build/drc_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/fujiko/DRC2027/ros2_ws/build/drc_hardware -- -j32 -l32
+[1.978s] Invoking command in '/home/fujiko/DRC2027/ros2_ws/build/drc_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/fujiko/DRC2027/ros2_ws/build/drc_hardware
+[1.981s] -- Install configuration: ""
+[1.981s] -- Installing: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/include
+[1.981s] -- Installing: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/include/drc_hardware
+[1.981s] -- Installing: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/include/drc_hardware/serial_port.hpp
+[1.981s] -- Installing: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/lib/libserial_port.a
+[1.981s] -- Installing: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/lib/drc_hardware/serial_test_node
+[1.981s] -- Set non-toolchain portion of runtime path of "/home/fujiko/DRC2027/ros2_ws/install/drc_hardware/lib/drc_hardware/serial_test_node" to ""
+[1.981s] -- Up-to-date: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/share/ament_index/resource_index/package_run_dependencies/drc_hardware
+[1.981s] -- Installing: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/share/ament_index/resource_index/parent_prefix_path/drc_hardware
+[1.981s] -- Up-to-date: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/share/drc_hardware/environment/ament_prefix_path.sh
+[1.981s] -- Up-to-date: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/share/drc_hardware/environment/ament_prefix_path.dsv
+[1.981s] -- Up-to-date: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/share/drc_hardware/environment/path.sh
+[1.981s] -- Up-to-date: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/share/drc_hardware/environment/path.dsv
+[1.981s] -- Up-to-date: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/share/drc_hardware/local_setup.bash
+[1.981s] -- Up-to-date: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/share/drc_hardware/local_setup.sh
+[1.981s] -- Up-to-date: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/share/drc_hardware/local_setup.zsh
+[1.981s] -- Up-to-date: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/share/drc_hardware/local_setup.dsv
+[1.981s] -- Up-to-date: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/share/drc_hardware/package.dsv
+[1.981s] -- Up-to-date: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/share/ament_index/resource_index/packages/drc_hardware
+[1.981s] -- Up-to-date: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/share/drc_hardware/cmake/drc_hardwareConfig.cmake
+[1.982s] -- Up-to-date: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/share/drc_hardware/cmake/drc_hardwareConfig-version.cmake
+[1.982s] -- Up-to-date: /home/fujiko/DRC2027/ros2_ws/install/drc_hardware/share/drc_hardware/package.xml
+[1.982s] Invoked command in '/home/fujiko/DRC2027/ros2_ws/build/drc_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/fujiko/DRC2027/ros2_ws/build/drc_hardware

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "drc_interfaces__rs",
+		"source" : "/home/fujiko/DRC2027/ros2_ws/build/drc_interfaces/drc_interfaces__rs"
+	}
+}
