@@ -9,6 +9,10 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/DriveCommand.msg"
   "msg/MotorFeedback.msg"
   "msg/RobotStatus.msg"
+  "msg/MechanismCommand.msg"
+  "msg/MechanismStatus.msg"
+  "msg/ChassisFeedback.msg"
+  "msg/LinkStatus.msg"
   DEPENDENCIES std_msgs
 )
 

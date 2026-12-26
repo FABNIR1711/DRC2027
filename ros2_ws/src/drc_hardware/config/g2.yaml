@@ -1,0 +1,24 @@
+ydlidar_ros2_driver_node:
+  ros__parameters:
+    frame_id: laser_frame
+    baudrate: 230400
+    lidar_type: 1
+    device_type: 0
+    # G2 model 15 according to YDLidar-SDK Dataset.md. Not G2A/G2C.
+    sample_rate: 5
+    intensity_bit: 8
+    intensity: true
+    fixed_resolution: true
+    isSingleChannel: false
+    auto_reconnect: true
+    support_motor_dtr: false
+    abnormal_check_count: 4
+    reversion: true
+    inverted: true
+    angle_max: 180.0
+    angle_min: -180.0
+    range_max: 16.0
+    range_min: 0.28
+    frequency: 10.0
+    invalid_range_is_inf: true
+    ignore_array: ""

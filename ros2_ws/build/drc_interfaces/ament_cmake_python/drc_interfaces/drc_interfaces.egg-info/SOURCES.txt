@@ -1,6 +1,0 @@
-setup.py
-drc_interfaces/__init__.py
-drc_interfaces.egg-info/PKG-INFO
-drc_interfaces.egg-info/SOURCES.txt
-drc_interfaces.egg-info/dependency_links.txt
-drc_interfaces.egg-info/top_level.txt

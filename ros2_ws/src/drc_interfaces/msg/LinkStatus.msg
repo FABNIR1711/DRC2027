@@ -1,0 +1,16 @@
+std_msgs/Header header
+uint64 session
+uint32 seq
+uint32 uptime_ms
+uint32 owner
+uint32 accepted_seq
+uint32 error_flags
+uint8 state
+uint8 flags
+uint8 last_reject
+uint16 crc_errors
+uint16 rejected
+uint32 rx_age_ms
+bool status_valid
+bool motion_valid
+bool mechanism_valid

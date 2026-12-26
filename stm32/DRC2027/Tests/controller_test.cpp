@@ -1,0 +1,68 @@
+#include "controller.hpp"
+#include <cassert>
+using namespace drc;
+int main() {
+  Controller off;
+  assert(off.state() == Fault && !off.session());
+  Controller c(1, {1000, 1000, 2000, true, false, false, 40});
+  Inputs i{};
+  i.permit = i.limits_valid = true;
+  c.tick(0, i);
+  auto status = [&](uint64_t t) {
+    auto f = c.prepare(Status, t, {});
+    c.sent(f, t);
+    return f.seq;
+  };
+  Frame a{Arm, 1, c.session()};
+  put(a.p, status(0));
+  put(a.p + 4, 123);
+  c.accept(40, Ok, a);
+  assert(c.state() == Disarmed);
+  put(a.p, status(50));
+  c.accept(51, Ok, a);
+  assert(c.state() == Armed);
+  Frame f{Control, 2, c.session()};
+  put(f.p, status(52));
+  put(f.p + 4, 123);
+  put(f.p + 8, 60, 2);
+  f.p[18] = 2;
+  c.accept(54, Ok, f);
+  assert(c.state() == Active);
+  f.seq++;
+  put(f.p, status(60));
+  put(f.p + 10, 100, 2);
+  c.accept(61, Ok, f);
+  assert(c.command().vx == 100);
+  put(f.p + 10, 200, 2);
+  c.accept(62, Ok, f);
+  assert(c.command().vx == 100);
+  f.seq++;
+  c.accept(80, Crc, f);
+  assert(c.command().vx == 100);
+  c.tick(119, i);
+  assert(c.state() == Active);
+  c.accept(120, Ok, f);
+  assert(c.state() == LinkLost && c.command().neutral());
+  assert(c.reset(121));
+  c.accept(122, Ok, a);
+  assert(c.state() == Disarmed);
+  i.estop = true;
+  c.tick(123, i);
+  i.estop = false;
+  c.tick(124, i);
+  c.accept(125, Ok, {Stop, 1, 0});
+  assert(c.state() == Estop);
+  assert(c.reset(126));
+  i.upper = i.lower = true;
+  c.tick(127, i);
+  assert(c.state() == Fault && !c.reset(128));
+  i.upper = i.lower = false;
+  c.tick(129, i);
+  assert(c.reset(130));
+  a.session = c.session();
+  put(a.p, status(131));
+  c.accept(132, Ok, a);
+  assert(c.state() == Armed);
+  c.tick(232, i);
+  assert(c.state() == LinkLost);
+}

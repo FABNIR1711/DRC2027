@@ -1,0 +1,15 @@
+/**:
+  ros__parameters:
+    device: ""
+    baudrate: 230400
+    protocol_version: 1
+    control_period_ms: 20
+    ttl_ms: 60
+    status_timeout_ms: 60
+    motion_timeout_ms: 60
+    mechanism_timeout_ms: 150
+    frame_timeout_ms: 15
+    write_timeout_ms: 15
+    auto_arm: false
+    safety_profile: ""
+    motion_limits: [0, 0, 0]

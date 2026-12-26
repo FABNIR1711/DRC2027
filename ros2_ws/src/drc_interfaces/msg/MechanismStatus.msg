@@ -1,0 +1,9 @@
+std_msgs/Header header
+uint32 sample_ms
+uint16 valid
+uint8 lift_state
+uint8 limit_flags
+uint8 arm_state
+uint8 pump_state
+uint16 pump_current
+int32 lift_position

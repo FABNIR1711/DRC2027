@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+ <name>DRC2027_H563</name>
+ <comment>STM32H563ZI external Makefile build</comment>
+ <projects/>
+ <buildSpec>
+  <buildCommand>
+   <name>org.eclipse.cdt.make.core.makeBuilder</name>
+   <triggers>full,incremental,</triggers>
+   <arguments>
+    <dictionary><key>org.eclipse.cdt.make.core.build.command</key><value>make</value></dictionary>
+    <dictionary><key>org.eclipse.cdt.make.core.build.target.inc</key><value>all</value></dictionary>
+    <dictionary><key>org.eclipse.cdt.make.core.build.target.full</key><value>all</value></dictionary>
+   </arguments>
+  </buildCommand>
+ </buildSpec>
+ <natures>
+  <nature>org.eclipse.cdt.core.cnature</nature>
+  <nature>org.eclipse.cdt.core.ccnature</nature>
+  <nature>org.eclipse.cdt.make.core.makeNature</nature>
+ </natures>
+</projectDescription>

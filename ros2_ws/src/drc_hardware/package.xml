@@ -7,8 +7,17 @@
   <license>Apache-2.0</license>
   <buildtool_depend>ament_cmake</buildtool_depend>
   <depend>rclcpp</depend>
+  <depend>drc_interfaces</depend>
+  <depend>std_srvs</depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <test_depend>rclpy</test_depend>
   <depend>std_msgs</depend>
   <depend>geometry_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>diagnostic_msgs</depend>
+  <exec_depend>realsense2_camera</exec_depend>
+  <exec_depend>ydlidar_ros2_driver</exec_depend>
   <export>
     <build_type>ament_cmake</build_type>
   </export>
